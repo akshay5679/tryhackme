@@ -1,0 +1,7 @@
+M='wdwsaaasaawwdwwddsddwddsdsdsaaaaaaddwwddaaaaswwaassdaassddwdds''dwdddwwaaaaaswwaassdsdddwsaawwddwdddsssaaawwaassdsdwwwddaassdddww'
+
+(for c in $(printf '%s' "$M" | fold -w1); do
+    printf '%s' "$c"
+    sleep 0.05
+done
+sleep 10) | ./yeti.elf
